@@ -25,28 +25,25 @@
 
     <!-- ================= PROJECT 1: GENERATIVE ART ================= -->
     <section class="project">
-      <h3>Generative Art: [YOUR PIECE'S TITLE]</h3>
+      <h3>Generative Art: Noise Grid</h3>
 
-      <!-- REPLACE the src with your piece's embed link.
-           For p5.js, use the "full" link, e.g.
-           https://editor.p5js.org/YOUR-USERNAME/full/SKETCH-ID -->
       <iframe
-        src="PASTE-YOUR-GENERATIVE-ART-EMBED-LINK-HERE"
-        title="Generative art piece by Daniel Han">
+        src="art.html"
+        title="Generative art piece by Daniel Han: an animated grid of pink and purple circles">
       </iframe>
 
-      <!-- REPLACE the href with the link that opens your piece in its editor -->
-      <a class="project-link" href="PASTE-YOUR-GENERATIVE-ART-LINK-HERE" target="_blank">
+      <a class="project-link" href="art.html" target="_blank">
         Open the generative art piece in a new tab &rarr;
       </a>
 
-      <!-- REPLACE with 2-3 sentences: what visitors see + one thing you learned -->
       <p class="caption">
-        This piece uses code to draw [describe the shapes, colors, or motion
-        visitors will see]. Instead of drawing each part by hand, I wrote
-        rules and let the program create the image. One thing I learned was
-        [e.g., how randomness and loops can turn a few lines of code into a
-        design that changes every time it runs].
+        This p5.js sketch draws an 8-by-8 grid of circles that slowly grow,
+        shrink, and shift between purple and pink. Each circle's size and
+        color come from Perlin noise, which changes a little every frame, so
+        the grid looks like it's breathing. One thing I learned was the
+        difference between <code>noise()</code> and <code>random()</code>:
+        random values jump around, but noise changes smoothly, which is what
+        makes the motion look natural.
       </p>
     </section>
 

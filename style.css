@@ -204,6 +204,16 @@ details p {
   background: var(--accent-2);
 }
 
+/* ---------- Generative art page (art.html) ---------- */
+
+body.art-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #141414;
+}
+
 /* ---------- Footer ---------- */
 
 footer {
