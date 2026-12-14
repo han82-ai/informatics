@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Han | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="site-title">Daniel Han <span>|</span> Portfolio</h1>
+    <nav>
+      <a href="index.html">About Me</a>
+      <a href="mywork.html" class="current">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>My Work</h2>
+    <p class="intro">
+      Three projects from this semester, each made with code: a generative
+      art piece, a song built in Strudel, and data visualizations made in R.
+    </p>
+
+    <!-- ================= PROJECT 1: GENERATIVE ART ================= -->
+    <section class="project">
+      <h3>Generative Art: [YOUR PIECE'S TITLE]</h3>
+
+      <!-- REPLACE the src with your piece's embed link.
+           For p5.js, use the "full" link, e.g.
+           https://editor.p5js.org/YOUR-USERNAME/full/SKETCH-ID -->
+      <iframe
+        src="PASTE-YOUR-GENERATIVE-ART-EMBED-LINK-HERE"
+        title="Generative art piece by Daniel Han">
+      </iframe>
+
+      <!-- REPLACE the href with the link that opens your piece in its editor -->
+      <a class="project-link" href="PASTE-YOUR-GENERATIVE-ART-LINK-HERE" target="_blank">
+        Open the generative art piece in a new tab &rarr;
+      </a>
+
+      <!-- REPLACE with 2-3 sentences: what visitors see + one thing you learned -->
+      <p class="caption">
+        This piece uses code to draw [describe the shapes, colors, or motion
+        visitors will see]. Instead of drawing each part by hand, I wrote
+        rules and let the program create the image. One thing I learned was
+        [e.g., how randomness and loops can turn a few lines of code into a
+        design that changes every time it runs].
+      </p>
+    </section>
+
+    <!-- ================= PROJECT 2: STRUDEL SONG ================= -->
+    <section class="project">
+      <h3>Strudel Song: Piano in C Major</h3>
+
+      <iframe
+        src="https://strudel.cc/#c2V0Y3BzKDAuNSkKCnN0YWNrKAogIAogIG4oIjxbMCAyIDQgX10gWzUgfiA0IDJdIFszIF8gMiAxXSBbMCB%2BIH4gfl0%2BIikKICAgIC5zY2FsZSgiQzQ6bWFqb3IiKS5zb3VuZCgicGlhbm8iKS5nYWluKDAuOCksCgogIG4oIjxbMCAyIDQgX10gWzUgfiA0IDJdIFszIF8gMiAxXSBbMCB%2BIH4gfl0%2BIi5hZGQoMikpCiAgICAuc2NhbGUoIkM0Om1ham9yIikuc291bmQoInBpYW5vIikuZ2FpbigwLjQpLmp1eChyZXYpLAoKICBub3RlKCI8W2MzLGUzLGczXSBbZjMsYTMsYzRdIFtnMyxiMyxkNF0gW2MzLGUzLGczXT4iKQogICAgLnNvdW5kKCJzYXd0b290aCIpLmxwZig4MDApLmdhaW4oMC4zKSwKCgogIG4oIjwwIDMgNCAwPiIuc3ViKDcpKQogICAgLnNjYWxlKCJDMzptYWpvciIpLnNvdW5kKCJzaW5lIikuZ2FpbigwLjcpLAoKICBzb3VuZCgiYmQqMiwgW34gc25dITIsIGhoKjgiKS5nYWluKDAuNykKKQo%3D"
+        title="Strudel song by Daniel Han">
+      </iframe>
+
+      <a class="project-link" href="https://strudel.cc/#c2V0Y3BzKDAuNSkKCnN0YWNrKAogIAogIG4oIjxbMCAyIDQgX10gWzUgfiA0IDJdIFszIF8gMiAxXSBbMCB%2BIH4gfl0%2BIikKICAgIC5zY2FsZSgiQzQ6bWFqb3IiKS5zb3VuZCgicGlhbm8iKS5nYWluKDAuOCksCgogIG4oIjxbMCAyIDQgX10gWzUgfiA0IDJdIFszIF8gMiAxXSBbMCB%2BIH4gfl0%2BIi5hZGQoMikpCiAgICAuc2NhbGUoIkM0Om1ham9yIikuc291bmQoInBpYW5vIikuZ2FpbigwLjQpLmp1eChyZXYpLAoKICBub3RlKCI8W2MzLGUzLGczXSBbZjMsYTMsYzRdIFtnMyxiMyxkNF0gW2MzLGUzLGczXT4iKQogICAgLnNvdW5kKCJzYXd0b290aCIpLmxwZig4MDApLmdhaW4oMC4zKSwKCgogIG4oIjwwIDMgNCAwPiIuc3ViKDcpKQogICAgLnNjYWxlKCJDMzptYWpvciIpLnNvdW5kKCJzaW5lIikuZ2FpbigwLjcpLAoKICBzb3VuZCgiYmQqMiwgW34gc25dITIsIGhoKjgiKS5nYWluKDAuNykKKQo%3D" target="_blank">
+        Open the song in Strudel &rarr;
+      </a>
+
+      <p class="caption">
+        This song was written entirely in code using Strudel, a live-coding
+        music tool. Press play to hear five layers stacked together: a piano
+        melody, a softer piano harmony, warm sawtooth chords moving through
+        C, F, G, and back to C, a sine-wave bass line, and a drum beat. One
+        thing I found interesting was that adding <code>.add(2)</code> to a
+        copy of the melody turned it into a harmony a third higher, and
+        <code>.jux(rev)</code> played that harmony backwards in one ear for
+        a stereo effect.
+      </p>
+    </section>
+
+    <!-- ================= PROJECT 3: R VISUALIZATIONS ================= -->
+    <section class="project">
+      <h3>R Data Visualizations: Cyberpunk: Edgerunners Episode Ratings</h3>
+      <p class="caption">
+        For these graphs, I used R to analyze real episode data from TVmaze
+        for the 20 episodes of <em>Cyberpunk: Edgerunners</em>. I made a
+        histogram, a line graph, and a bar graph, then customized each one
+        with colors, titles, and axis settings. The most interesting part was
+        that the data disagreed with my opinion: I think Season 1 is better,
+        but Season 2 actually averaged a higher rating (7.76 vs. 7.57).
+      </p>
+
+      <figure>
+        <img src="ratings_histogram.png"
+             alt="Histogram of ratings for all 20 Cyberpunk: Edgerunners episodes. Most ratings fall between 7.3 and 8.4, with a cluster at 8.4 and a few low ratings of 6.4, 6.9, and 7.0 forming a tail toward lower scores.">
+        <figcaption>
+          <strong>Graph 1: Episode Ratings (Histogram).</strong>
+          Most episodes are rated between 7.3 and 8.4. The three lowest
+          ratings, all from the start of Season 2, create a tail toward lower
+          scores, so the distribution is left-skewed. Even so, the mean (7.67)
+          and median (7.6) ended up almost the same.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="ratings_over_time.png"
+             alt="Line graph of episode rating by episode order from 1 to 20. Season 1, episodes 1 to 10, stays steady between 7.3 and 7.8. Ratings drop to 6.4 at episode 11, the start of Season 2, climb to 8.4 for episodes 16 to 19, and fall to 7.3 at the final episode.">
+        <figcaption>
+          <strong>Graph 2: Ratings Over Time (Line Graph).</strong>
+          Season 1 stays steady between 7.3 and 7.8. Season 2 starts with the
+          lowest rating in the series (6.4), then climbs to 8.4 for four
+          straight episodes before dropping at the finale.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="storyline_words.png"
+             alt="Bar graph of how many episode descriptions mention each term: David in 9 descriptions, Talia in 6, Arasaka in 4, and revenge in 3.">
+        <figcaption>
+          <strong>Graph 3: Episode Storylines (Bar Graph).</strong>
+          I searched the 20 episode descriptions for four terms. David, the
+          Season 1 lead, appears in 9; Talia, from Season 2, in 6; the
+          Arasaka corporation in 4; and "revenge" in 3. Arasaka is the only
+          character or group that shows up in both seasons.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= REFLECTION ================= -->
+    <section class="project">
+      <h3>Reflection</h3>
+      <p>
+        The biggest connection I see between these projects is that each one
+        works by writing rules instead of making something by hand: my
+        generative art follows drawing rules, my Strudel song repeats musical
+        patterns, and my R graphs turn columns of numbers into pictures. The
+        skill I developed most this semester was experimenting with code,
+        changing one argument at a time and seeing what happened, which
+        taught me more than getting it right on the first try. My R project
+        also showed me that data can challenge my own opinions, since the
+        ratings disagreed with what I thought about the show. Because I want
+        to work in finance, I'd like to explore using R to analyze stock
+        price data next, the same way I analyzed episode ratings here.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Daniel Han &middot; Fall 2026 Portfolio</p>
+  </footer>
+
+</body>
+</html>
